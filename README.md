@@ -28,6 +28,7 @@ The codes are available in java and python.
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/hari-459/leetcode/tree/main/LeetCode/Easy/0412-fizz-buzz/) | Easy |
 | [0537-complex-number-multiplication](https://github.com/hari-459/Coding/tree/main/LeetCode/Medium/0537-complex-number-multiplication/) | Medium |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hari-459/Coding/tree/main/LeetCode/Easy/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/hari-459/leetcode/tree/main/LeetCode/Easy/2553-separate-the-digits-in-an-array/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -75,6 +76,7 @@ The codes are available in java and python.
 | [0217-contains-duplicate](https://github.com/hari-459/leetcode/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/hari-459/leetcode/tree/main/LeetCode/Easy/0242-valid-anagram/) | Easy |
 | [0525-contiguous-array](https://github.com/hari-459/leetcode/tree/main/LeetCode/Medium/0525-contiguous-array/) | Medium |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hari-459/Coding/tree/main/LeetCode/Easy/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -98,6 +100,7 @@ The codes are available in java and python.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hari-459/leetcode/tree/main/LeetCode/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0217-contains-duplicate](https://github.com/hari-459/leetcode/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
 | [0525-contiguous-array](https://github.com/hari-459/leetcode/tree/main/LeetCode/Medium/0525-contiguous-array/) | Medium |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hari-459/Coding/tree/main/LeetCode/Easy/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/hari-459/leetcode/tree/main/LeetCode/Easy/2553-separate-the-digits-in-an-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -110,6 +113,7 @@ The codes are available in java and python.
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/hari-459/leetcode/tree/main/LeetCode/Easy/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/hari-459/leetcode/tree/main/LeetCode/Easy/0242-valid-anagram/) | Easy |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hari-459/Coding/tree/main/LeetCode/Easy/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -142,4 +146,12 @@ The codes are available in java and python.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/hari-459/leetcode/tree/main/LeetCode/Easy/0175-combine-two-tables/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hari-459/Coding/tree/main/LeetCode/Easy/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/hari-459/Coding/tree/main/LeetCode/Easy/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 <!---LeetCode Topics End-->
